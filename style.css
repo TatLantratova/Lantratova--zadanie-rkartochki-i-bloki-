@@ -1,0 +1,75 @@
+body 
+{
+background-color: #ffc0ff ;
+background-repeat:repeat-y ;
+background-position: center top;
+}
+
+img
+{
+    width: 50px;
+}
+
+p
+{
+    background-color: rgb(250, 219, 215);
+}
+div
+{
+     background-color: rgb(110, 110, 238);
+    height: 100px;
+      color: black;
+    margin: 50px 50px 50px 30px;
+    padding:10px ;
+    border: 2px solid #ffc025;
+    border-radius:5px ;
+}
+.kontent
+{
+    background-color: rgb(110, 238, 138);
+    height: 150px;
+      color: black;
+    margin: 50px 50px 50px 30px;
+    padding:10px ;
+    border: 2px solid #ff2534;
+    border-radius:5px ;
+}
+
+.kontent1
+{
+   background-color: rgb(110, 221, 238);
+    height: 600px;
+      color: black;
+    margin: 50px 50px 50px 30px;
+    padding:10px ;
+    border: 2px solid #0c0102;
+    border-radius:5px ; 
+}
+
+.kontent2
+{
+    background-color: rgb(238, 110, 200);
+    height: 400px;
+      color: black;
+    margin: 50px 50px 50px 30px;
+    padding:10px ;
+    border: 2px solid #ffe925;
+    border-radius:5px ;
+}
+.frobt
+{
+    background-color: rgb(51, 116, 124);
+    height: 150px;
+      color: black;
+    margin: 50px 50px 50px 30px;
+    padding:10px ;
+    border: 2px solid #0f0e03;
+    border-radius:5px ;
+}
+button
+{
+     width: 170;
+    height: 40;
+    color: white;
+    background-color: black;
+}
